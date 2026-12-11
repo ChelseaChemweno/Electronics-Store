@@ -295,46 +295,7 @@ body.auth-page {
     padding: 50px 30px;
 }
 
-/* COLOUR CIRCLES */
 
-.color-circles {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-bottom: 95px;
-}
-
-.color-circles span {
-    display: block;
-    width: 105px;
-    height: 105px;
-    border-radius: 50%;
-    margin-left: -28px;
-    flex-shrink: 0;
-}
-
-.color-circles span:first-child {
-    margin-left: 0;
-    background-color: #eee6d8;
-}
-
-.color-circles span:nth-child(2) {
-    background-color: #b9c1bf;
-}
-
-.color-circles span:nth-child(3) {
-    background-color: #bc9689;
-}
-
-.color-circles span:nth-child(4) {
-    background-color: #806658;
-}
-
-.color-circles span:nth-child(5) {
-    background-color: #604941;
-}
-
-/* WHITE BOXES */
 
 .auth-boxes {
     width: 100%;

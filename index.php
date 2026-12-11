@@ -15,9 +15,8 @@
 
     <nav>
         <a href="index.php">Home</a>
-        <a href="shop/">Shop</a>
+        <a href="shop/products.php">Shop</a>
         <a href="shop/">New Arrivals</a>
-        <a href="shop/">Categories</a>
         <a href="shop/">Deals</a>
         <a href="#">About</a>
         <a href="#">Contact</a>
@@ -78,7 +77,7 @@
         <div class="category">
             <img src="assets/img/samsung-category-landing-page.jpg" alt="Samsung">
             <h3>Samsung</h3>
-            <a href="shop/">Shop Now →</a>
+            <a href=<a href="shop/products.php">Shop</a>">Shop Now →</a>
         </div>
 
         <div class="category">
